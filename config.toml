@@ -11,6 +11,9 @@ GoogleAnalytics = "GTM-MSQL9L7"
 
 disableFastRender = true
 
+# Blog and project content now live on standalone sites.
+disableKinds = ["taxonomy", "term"]
+
 enableEmoji = "true"
 
 [Social]
