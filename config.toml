@@ -7,8 +7,6 @@ PygmentsStyle = "monokai"
 
 rssLimit  = 10  # Maximum number of items in the RSS feed.
 
-GoogleAnalytics = "GTM-MSQL9L7"
-
 disableFastRender = true
 
 # Blog and project content now live on standalone sites.
@@ -18,13 +16,6 @@ enableEmoji = "true"
 
 [Social]
   twitter = "sudoist"
-[twitter]
-  card = "summary_large_image"
-  site = "@twittername"
-  creator = "@twitternameofcreator"
-  title = "Special Title for the Card"
-  description = "Special Description for the card max. 200 characters"
-  image = "https://example.com/great-picture.jpg"
 [author]
   name = "John Cosio"
 
@@ -39,9 +30,9 @@ enableEmoji = "true"
   dateformNumTime = "2006-01-02 15:04 -0700"
 
   # Metadata mostly used in document's head
-  description = "Personal website of John Cosio, Independent Software Consultant helping businesses build custom software, AI applications, and SaaS products."
+  description = "Personal website of John Cosio, independent software consultant and founder of Tigasoft Solutions. Explore my projects, professional experience and writings."
   keywords = "John Cosio, Independent Software Consultant, AI, SaaS, Web Development, Technology, Gaming, Photography, Music, Sports, Philippines"
-  images = [""]
+  images = ["/images/logo.png"]
 
   # Homepage
   homeHeader = "Greetings traveller!"
