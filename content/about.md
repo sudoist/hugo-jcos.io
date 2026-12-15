@@ -2,7 +2,7 @@
 categories = []
 cover = "business_card_jcos-300x158_jqgoux.png"
 date = "2019-05-23T16:00:00+00:00"
-description = "Hello, my name is John Cosio. I'm an Independent Software Consultant and founder of Tigasoft I.T. Solutions."
+description = "Hello, my name is John Cosio. I'm an Independent Software Consultant and founder of Tigasoft Solutions."
 layout = "about"
 slug = "about"
 tags = ["About"]
@@ -14,7 +14,7 @@ type = "pages"
 
 #### Hello, my name is John Cosio.
 
-I'm an **Independent Software Consultant** based in the Philippines and the founder of **Tigasoft I.T. Solutions**.
+I'm an **Independent Software Consultant** based in the Philippines and the founder of **Tigasoft Solutions**.
 
 I've been building software professionally since 2010, helping businesses turn ideas into custom web applications, internal systems, SaaS products, and more recently, AI-powered solutions.
 
